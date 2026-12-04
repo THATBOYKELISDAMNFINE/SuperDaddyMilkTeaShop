@@ -1,0 +1,10 @@
+{
+  "description": "Browse Super Daddy’s milk tea and food menu, customize drinks, and place pickup or delivery orders with an easy online cart.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
