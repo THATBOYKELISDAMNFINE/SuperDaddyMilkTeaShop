@@ -25,3 +25,10 @@
 /* Split catalog navigation */
 .hero-buttons{display:flex;gap:12px;flex-wrap:wrap}.category-dropdown{position:relative;width:min(100%,420px);margin:auto}.dropdown-trigger{width:100%;height:52px;padding:0 17px;background:var(--cream);border:1px solid var(--ink);border-radius:12px;display:flex;align-items:center;justify-content:space-between;font-weight:600;text-align:left}.dropdown-trigger i{width:9px;height:9px;border-right:1.5px solid;border-bottom:1.5px solid;transform:rotate(45deg) translateY(-3px);transition:transform .2s}.category-dropdown.open .dropdown-trigger i{transform:rotate(225deg) translate(-2px,-2px)}.dropdown-options{position:absolute;left:0;right:0;top:calc(100% + 7px);background:var(--cream);border:1px solid var(--ink);border-radius:12px;padding:6px;box-shadow:4px 4px 0 var(--ink);max-height:330px;overflow-y:auto;z-index:25}.dropdown-options button{display:block;width:100%;border:0;border-radius:7px;background:transparent;text-align:left;padding:10px 12px;font-size:12px}.dropdown-options button:hover,.dropdown-options button.selected{background:var(--ink);color:var(--cream)}
 @media(max-width:640px){.hero-buttons{flex-direction:column}.hero-buttons .btn{width:100%}.category-dropdown{width:100%}}
+/* Fix: product/checkout popup scrolling */
+.modal-content{max-height:90vh}
+@media(max-width:640px){
+  .product-modal{max-height:92dvh;overflow-y:auto;overscroll-behavior:contain;-webkit-overflow-scrolling:touch}
+  .modal-content{max-height:none;overflow:visible}
+  .modal-close{position:sticky;top:12px;float:right;margin:12px 12px -52px 0}
+}
